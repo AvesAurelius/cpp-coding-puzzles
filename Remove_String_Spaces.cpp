@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 #include <vector>
-
+//09.04.2025
 std::string no_space(const std::string& x)
 {
   std::vector<char> space = {' '};
