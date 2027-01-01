@@ -1,5 +1,5 @@
 #include <vector>
-
+//09.04.2025
 using namespace std; 
 
 int findSmallest(vector <int> list)
